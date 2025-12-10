@@ -1,0 +1,56 @@
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #3498db;
+  --background-color: #ecf0f1;
+  --text-color: #333;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: var(--background-color);
+}
+
+.visualization-container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.chart, .map {
+  width: 100%;
+  height: 500px;
+}
+
+.tooltip {
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  pointer-events: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .chart, .map {
+    height: 350px;
+  }
+}
+
+/* DataTables Styling */
+.dataTables_wrapper {
+  margin-top: 1rem;
+}
+
+/* Leaflet Map Adjustments */
+.leaflet-container {
+  height: 500px;
+  max-width: 100%;
+}

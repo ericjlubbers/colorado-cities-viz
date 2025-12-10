@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorado Cities - Population Point Map</title>
+    
+    <!-- Leaflet CSS and JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <!-- D3 for data loading -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    
+    <!-- DataTables -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    
+    <!-- Local Styles -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="visualization-container">
+        <h1>Colorado Cities Population Point Map</h1>
+        
+        <div id="cities-map" class="map"></div>
+        
+        <table id="cities-table" class="display">
+            <thead>
+                <tr>
+                    <th>City</th>
+                    <th>County</th>
+                    <th>Population</th>
+                    <th>Latitude</th>
+                    <th>Longitude</th>
+                </tr>
+            </thead>
+        </table>
+    </div>
+
+    <script src="js/point-map.js"></script>
+</body>
+</html>
