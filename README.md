@@ -105,26 +105,3 @@ colorado-cities-viz/
 ## 🐛 Troubleshooting
 
 Experiencing issues? Check our [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for common solutions.
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingVisualization`)
-3. Commit your changes (`git commit -m 'Add some amazing visualization'`)
-4. Push to the branch (`git push origin feature/AmazingVisualization`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is open-source. 
-[Choose an appropriate license and add details]
-
-## 🏆 Acknowledgments
-
-- Inspiration from data visualization pioneers
-- Open-source community
-- Colorado's rich geographic diversity
-
----
-
-**Happy Coding! 🚀📊🗺️**
